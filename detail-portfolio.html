@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detail Project | Portfolio</title>
+    <!-- Tailwind Play CDN for preview (Replace with your dist/css/final.css if needed) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#06b6d4',
+                        dark: '#0f172a',
+                    },
+                    container: {
+                        center: true,
+                        padding: '1rem',
+                    },
+                }
+            }
+        }
+    </script>
+    <script>
+        if (localStorage.theme === 'dark' || (!('theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+            document.documentElement.classList.add('dark');
+        } else {
+            document.documentElement.classList.remove('dark');
+        }
+    </script>
+    <style>
+        #dark-toggle:checked ~ label .toggle-circle {
+            transform: translateX(100%);
+        }
+    </style>
+</head>
+
+<body class="bg-slate-50 text-slate-800 antialiased dark:bg-slate-950 dark:text-slate-200 transition-colors duration-300">
+
+    <!-- Header -->
+    <header class="bg-white/80 backdrop-blur-md border-b border-slate-200 fixed top-0 left-0 w-full z-50 dark:bg-slate-900/80 dark:border-slate-800">
+        <div class="container mx-auto px-4 md:px-6 py-4 flex justify-between items-center">
+            <h1 class="text-xl font-extrabold tracking-tight text-primary uppercase">
+                Project<span class="text-slate-900 dark:text-white">Detail</span>
+            </h1>
+
+            <div class="flex items-center gap-4">
+                <a href="index.html#portfolio" class="group flex items-center text-sm font-medium text-slate-600 dark:text-slate-400 hover:text-primary dark:hover:text-primary transition-all">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 mr-1 transform group-hover:-translate-x-1 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 19l-7-7m0 0l7-7m-7 7h18" />
+                    </svg>
+                    Kembali
+                </a>
+                
+                <div class="h-6 w-px bg-slate-200 dark:bg-slate-700 hidden sm:block"></div>
+
+                <div class="flex items-center gap-2">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 text-slate-400" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364-6.364l-.707.707M6.343 17.657l-.707.707m12.728 0l-.707-.707M6.343 6.343l-.707-.707M16.5 12a4.5 4.5 0 11-9 0 4.5 4.5 0 019 0z" /></svg>
+                    <input type="checkbox" class="hidden" id="dark-toggle" />
+                    <label for="dark-toggle" class="relative inline-flex h-6 w-11 items-center cursor-pointer rounded-full bg-slate-300 dark:bg-slate-700 p-1 transition-colors">
+                        <div class="toggle-circle h-4 w-4 rounded-full bg-white shadow-sm transition duration-300 ease-in-out"></div>
+                    </label>
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 text-slate-400" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z" /></svg>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="pt-28 pb-20">
+        <div class="container max-w-6xl">
+            <!-- Project Card Wrapper -->
+            <article class="bg-white rounded-3xl shadow-xl shadow-slate-200/50 overflow-hidden dark:bg-slate-900 dark:shadow-none border border-slate-100 dark:border-slate-800">
+                
+                <!-- Hero Image Section -->
+                <div class="relative w-full aspect-video md:aspect-[21/9] bg-slate-100 dark:bg-slate-800/50 overflow-hidden group flex items-center justify-center p-6 md:p-12">
+                    <img id="portfolioImage" 
+                         class="max-w-full max-h-full object-contain drop-shadow-2xl transition duration-700 group-hover:scale-105" 
+                         src="https://via.placeholder.com/1200x600" 
+                         alt="Project Image">
+                </div>
+
+                <!-- Content Body -->
+                <div class="p-8 md:p-14">
+                    <header class="mb-10 text-center md:text-left">
+                        <h1 id="portfolioTitle" class="text-3xl md:text-5xl font-black text-slate-900 dark:text-white mb-4 tracking-tight">
+                            Loading Title...
+                        </h1>
+                        <p id="portfolioDesc" class="text-lg text-slate-600 dark:text-slate-400 leading-relaxed max-w-3xl">
+                            Please wait while we fetch the project details.
+                        </p>
+                    </header>
+
+                    <!-- Features Section -->
+                    <div class="mb-12">
+                        <h3 class="flex items-center text-xl font-bold mb-6 text-slate-900 dark:text-white">
+                            <span class="w-8 h-1 bg-primary rounded-full mr-3"></span>
+                            Fitur Utama
+                        </h3>
+                        <div id="portfolioFeatures" class="grid sm:grid-cols-2 gap-4">
+                            <!-- Features will be injected here -->
+                        </div>
+                    </div>
+
+                    <!-- Action Buttons -->
+                    <div class="flex flex-wrap items-center gap-4 pt-8 border-t border-slate-100 dark:border-slate-800">
+                        <a id="portfolioLink" target="_blank"
+                           class="flex-1 sm:flex-none text-center bg-primary hover:bg-cyan-500 text-white px-10 py-4 rounded-2xl font-bold shadow-lg shadow-primary/30 transition-all active:scale-95">
+                            Demo Aplikasi
+                        </a>
+                        <a id="contactLink" target="_blank"
+                           class="flex-1 sm:flex-none text-center border-2 border-slate-200 text-slate-700 dark:border-slate-700 dark:text-slate-300 px-10 py-4 rounded-2xl font-bold hover:bg-slate-50 dark:hover:bg-slate-800 transition-all">
+                            Hubungi Kami
+                        </a>
+                    </div>
+                </div>
+            </article>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="py-16 border-t border-slate-200 dark:border-slate-800">
+        <div class="container text-center">
+            <div class="flex justify-center gap-4 mb-8">
+                <!-- Social Media Icons (Optimized for size and hover) -->
+                <a href="#" class="p-3 rounded-full bg-white border border-slate-200 text-slate-400 hover:text-primary hover:border-primary transition-all shadow-sm dark:bg-slate-900 dark:border-slate-800">
+                    <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+                </a>
+                <a href="#" class="p-3 rounded-full bg-white border border-slate-200 text-slate-400 hover:text-primary hover:border-primary transition-all shadow-sm dark:bg-slate-900 dark:border-slate-800">
+                    <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 1.166.054 1.8.249 2.223.415.562.217.96.477 1.382.896.419.419.679.819.896 1.381.164.422.36 1.057.413 2.227.057 1.266.07 1.646.07 4.85s-.015 3.585-.074 4.85c-.061 1.17-.256 1.805-.421 2.227-.224.562-.479.96-.899 1.382-.419.419-.824.679-1.38.896-.42.164-1.065.36-2.235.413-1.274.057-1.649.07-4.859.07-3.211 0-3.586-.015-4.859-.074-1.171-.061-1.816-.256-2.236-.421-.569-.224-.96-.479-1.379-.899-.421-.419-.69-.824-.9-1.38-.165-.42-.359-1.065-.42-2.235-.045-1.26-.061-1.649-.061-4.844 0-3.196.016-3.586.061-4.861.061-1.17.255-1.814.42-2.234.21-.57.479-.96.9-1.381.419-.419.81-.689 1.379-.898.42-.166 1.051-.361 2.221-.421 1.275-.045 1.65-.06 4.859-.06l.045.03zM12 0C8.741 0 8.333.014 7.053.072 5.775.132 4.905.333 4.14.63c-.789.306-1.459.717-2.126 1.384S.935 3.35.63 4.14C.333 4.905.131 5.775.072 7.053.012 8.333 0 8.74 0 12s.015 3.667.072 4.947c.06 1.277.261 2.148.558 2.913.306.788.717 1.459 1.384 2.126.667.666 1.336 1.079 2.126 1.384.766.296 1.636.499 2.913.558C8.333 23.988 8.74 24 12 24s3.667-.015 4.947-.072c1.277-.06 2.148-.262 2.913-.558.788-.306 1.459-.718 2.126-1.384.666-.667 1.079-1.335 1.384-2.126.296-.765.499-1.636.558-2.913.06-1.28.072-1.687.072-4.947s-.015-3.667-.072-4.947c-.06-1.277-.262-2.149-.558-2.913-.306-.789-.718-1.459-1.384-2.126C21.319 1.347 20.651.935 19.86.63c-.765-.297-1.636-.499-2.913-.558C15.667.012 15.26 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+                </a>
+            </div>
+            <p class="text-sm font-medium text-slate-500 dark:text-slate-500 mb-2">
+                Dibuat dengan <span class="text-rose-500 animate-pulse">❤</span> oleh 
+                <a href="#" class="text-slate-900 dark:text-white font-bold hover:text-primary">Founder EDUSYNC</a>
+            </p>
+            <p class="text-xs text-slate-400">
+                Template by EDUSYNC &bull; Powered by Tailwind CSS
+            </p>
+        </div>
+    </footer>
+
+    <script>
+        // Data Portfolio (Keep as is for functionality)
+        const portfolioData = {
+            landing: {
+                title: "Platform Test Online (TKA/ASN/BUMN)",
+                image: "dist/img/portfolio/1.png",
+                desc: "Platform test berbasis CAT (Computer Assisted Test) untuk pelaksanaan seleksi kompetitif seperti TKA, ASN, BUMN, dan tes serupa. Menyediakan bank soal terstruktur, timer realtime, hasil otomatis, dan analisis kekuatan/kelemahan peserta.",
+                features: [
+                    "Bank soal terstruktur dengan pengelolaan kategori dan level kesulitan.",
+                    "Timer realtime untuk simulasi ujian dengan batas waktu yang jelas.",
+                    "Hasil otomatis dengan statistik dan rekomendasi belajar.",
+                    "Analisis kekuatan & kelemahan peserta untuk fokus persiapan." 
+                ],
+                link: "https://script.google.com/macros/s/AKfycbxrKfmhJkn0tw9yOfk5Fh1whnaybRflaqc-abIqg9g-hzQWdFInpvH5zT_QWhJsKDVE/exec"
+            },
+            documentation: {
+                title: "Absensi Digital (Foto / Scan QR)",
+                image: "dist/img/portfolio/2.png",
+                desc: "Sistem absensi digital yang memungkinkan pencatatan kehadiran melalui foto atau pemindaian QR Code, cocok untuk sekolah, pelatihan, dan acara.",
+                features: [
+                    "Absensi cepat dengan QR Code atau kamera selfie.",
+                    "Rekap presensi otomatis dan laporan harian.",
+                    "Validasi kehadiran untuk mencegah manipulasi data.",
+                    "Integrasi data hadir dengan sistem akademik atau HR." 
+                ],
+                link: "https://script.google.com/macros/s/AKfycbw51ac3ZlBZ-1R7w9UPtyDwbTb7zfa0qM7xAfJ4dPnqfnTny9dlC4pJl02eenZXnp-7/exec"
+            },
+            ecommerce: {
+                title: "SPMB Digital (Sistem Penerimaan Siswa Baru)",
+                image: "dist/img/portfolio/3.png",
+                desc: "Sistem pendaftaran siswa baru digital untuk mempermudah proses seleksi, verifikasi berkas, dan pengelolaan data calon peserta didik secara terpusat.",
+                features: [
+                    "Form pendaftaran online dengan validasi otomatis.",
+                    "Manajemen berkas dan verifikasi dokumen digital.",
+                    "Laporan seleksi dan status pendaftaran secara realtime.",
+                    "Notifikasi dan pengumuman hasil terintegrasi." 
+                ],
+                link: "https://script.google.com/macros/s/AKfycbyagm8Nwwivhj9E2VwEl2ekI5z6IAl-PKBWrWeU7Qav3rSy-5KTuwuwYzX253l9vCyjug/exec"
+            },
+            tribute: {
+                title: "Literasi Digital",
+                image: "dist/img/portfolio/4.png",
+                desc: "Sistem literasi digital untuk membantu pengguna membaca, mencatat, dan memantau aktivitas literasi dalam lingkungan pembelajaran.",
+                features: [
+                    "Perpustakaan digital dengan pencarian cepat.",
+                    "Pelacakan durasi membaca dan statistik kegiatan.",
+                    "Fitur catatan & bookmark untuk kemudahan belajar.",
+                    "Rekomendasi konten berdasarkan minat pengguna." 
+                ],
+                link: "https://script.google.com/macros/s/AKfycbzoxvr3SKWyNwZTwUQ8q44GSOR-d-YjRSHnB1tKUsUAiHcA828dJjvgKYVA1m1mQJQwOA/exec"
+            }
+        };
+
+        // Logic Initialization
+        const params = new URLSearchParams(window.location.search);
+        const projectKey = params.get("project") || "landing";
+        const data = portfolioData[projectKey] || portfolioData.landing;
+
+        // Generate contact URL with proper encoding
+        const contactUrl = "https://wa.me/6282272018560?text=Halo%20saya%20ingin%20memesan%20" + encodeURIComponent(data.title) + "%20untuk%20instansi%20saya.";
+
+        // Populate Content
+        document.getElementById("portfolioTitle").textContent = data.title;
+        document.getElementById("portfolioImage").src = data.image;
+        document.getElementById("portfolioDesc").textContent = data.desc;
+        document.getElementById("portfolioLink").href = data.link;
+        document.getElementById("contactLink").href = contactUrl;
+
+        const featureContainer = document.getElementById("portfolioFeatures");
+        data.features.forEach(feature => {
+            const div = document.createElement("div");
+            div.className = "group flex items-center gap-4 bg-slate-50 p-5 rounded-2xl border border-transparent hover:border-primary/20 hover:bg-white hover:shadow-lg hover:shadow-slate-200/50 transition-all dark:bg-slate-800/50 dark:hover:bg-slate-800 dark:hover:shadow-none dark:hover:border-primary/30";
+            div.innerHTML = `
+                <div class="flex-shrink-0 w-10 h-10 flex items-center justify-center rounded-xl bg-primary/10 text-primary group-hover:bg-primary group-hover:text-white transition-colors">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                    </svg>
+                </div>
+                <p class="font-semibold text-slate-700 dark:text-slate-300">${feature}</p>
+            `;
+            featureContainer.appendChild(div);
+        });
+
+        // Dark Mode Logic
+        const darkToggle = document.querySelector('#dark-toggle');
+        const html = document.querySelector('html');
+
+        if (localStorage.theme === 'dark' || (!('theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+            darkToggle.checked = true;
+        }
+
+        darkToggle.addEventListener('change', function() {
+            if (this.checked) {
+                html.classList.add('dark');
+                localStorage.theme = 'dark';
+            } else {
+                html.classList.remove('dark');
+                localStorage.theme = 'light';
+            }
+        });
+    </script>
+</body>
+</html>

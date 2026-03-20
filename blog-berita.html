@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>EDUSYNC</title>
+    <link href="dist/css/final.css" rel="stylesheet" />
+    <!-- Dark Mode Initializer -->
+    <script>
+      if (localStorage.theme === 'dark' || (!('theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+        document.documentElement.classList.add('dark');
+      } else {
+        document.documentElement.classList.remove('dark');
+      }
+    </script>
+  </head>
+  <body class="bg-slate-50 text-slate-800 antialiased dark:bg-slate-950 dark:text-slate-200 transition-colors duration-300">
+    
+    <!-- Header Start -->
+    <header class="absolute top-0 left-0 z-10 flex w-full items-center bg-transparent">
+      <div class="container">
+        <div class="relative flex items-center justify-between">
+          <div class="px-4">
+            <a href="index.html#home" class="block py-6 text-lg font-bold text-primary">EDUSYNC</a>
+          </div>
+          <div class="flex items-center px-4">
+            <nav id="nav-menu" class="flex">
+              <ul class="flex items-center">
+                <li class="group">
+                  <a href="index.html#blog" class="mx-8 flex py-2 text-base text-dark group-hover:text-primary dark:text-white">Kembali</a>
+                </li>
+                <li class="flex items-center">
+                  <div class="flex">
+                    <span class="mr-2 text-sm text-slate-500">light</span>
+                    <input type="checkbox" class="hidden" id="dark-toggle" />
+                    <label for="dark-toggle">
+                      <div class="flex h-5 w-9 cursor-pointer items-center rounded-full bg-slate-500 p-1">
+                        <div class="toggle-circle h-4 w-4 rounded-full bg-white transition duration-300 ease-in-out"></div>
+                      </div>
+                    </label>
+                    <span class="ml-2 text-sm text-slate-500">dark</span>
+                  </div>
+                </li>
+              </ul>
+            </nav>
+          </div>
+      </div>
+    </header>
+    <!-- Header End -->  
+
+    <!-- Article Wrapper -->
+    <main class="pt-36 pb-32 bg-slate-100 dark:bg-slate-800">
+      <div class="container">
+        
+        <!-- Breadcrumb -->
+        <div class="w-full px-4 mb-6">
+          <nav class="flex text-sm text-slate-500 dark:text-slate-400">
+            <ol class="flex items-center space-x-2">
+              <li><a href="index.html" class="hover:text-primary transition">Beranda</a></li>
+              <li><span class="mx-2">/</span></li>
+              <li><a href="blog.html" class="hover:text-primary transition">Blog</a></li>
+              <li><span class="mx-2">/</span></li>
+              <li class="breadcrumb-link text-primary font-medium truncate max-w-[150px] sm:max-w-none">Perilisan Fitur Baru: Simulasi CAT</li>
+            </ol>
+          </nav>
+        </div>
+
+        <div class="flex flex-wrap justify-center">
+          
+          <!-- Article Content Column -->
+          <div class="w-full px-4 lg:w-8/12 xl:w-7/12">
+            
+            <!-- Article Header -->
+            <header class="mb-10 text-center lg:text-left">
+              <span class="article-badge mb-4 inline-block rounded-full bg-primary/10 px-4 py-1.5 text-xs font-semibold uppercase tracking-wider text-primary dark:bg-primary/20">Update Platform</span>
+              <h1 class="article-title mb-6 text-3xl font-bold leading-tight text-dark dark:text-white sm:text-4xl lg:text-5xl">
+                Perilisan Fitur Baru: Simulasi CAT (Computer Assisted Test) EDUSYNC v2.0
+              </h1>
+              
+              <!-- Author Meta Info -->
+              <div class="flex items-center justify-center lg:justify-start mt-6">
+                <img src="test.png" alt="Juan Daniel" class="author-img h-8 w-8 rounded-full object-contain shadow-sm max-w-full h-auto" />
+                <div class="ml-4 text-left">
+                  <p class="author-name text-sm font-bold text-dark dark:text-white">Juan Daniel</p>
+                  <p class="text-xs text-secondary"><span class="article-date">24 Oktober 2024</span> &bull; <span class="read-time">5 Menit Membaca</span></p>
+                </div>
+              </div>
+            </header>
+
+            <!-- Hero Image -->
+            <div class="mb-10 w-full overflow-hidden rounded-2xl shadow-lg">
+              <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80" alt="Simulasi CAT EDUSYNC" class="hero-img w-full object-cover aspect-video max-w-full h-auto" />
+              <p class="hero-caption text-center text-xs text-slate-500 mt-3 italic">Ilustrasi antarmuka ujian di platform EDUSYNC. Sumber: Unsplash.</p>
+            </div>
+
+            <!-- Body Content -->
+            <article class="article-content text-lg text-secondary dark:text-slate-300">
+              <p>
+                Kami dengan bangga mengumumkan perilisan pembaruan terbesar tahun ini untuk platform EDUSYNC. Menjawab tingginya permintaan dari para mitra sekolah dan lembaga pelatihan, fitur simulasi CAT (Computer Assisted Test) kini telah rilis sepenuhnya di versi 2.0. 
+              </p>
+              
+              <p>
+                Simulasi ini dirancang dengan algoritma yang mengadaptasi sistem ujian resmi milik negara. Tujuannya sangat jelas: memberikan pengalaman nyata dan mengurangi rasa gugup peserta didik saat hari ujian tiba, baik itu untuk seleksi CPNS, BUMN, maupun ujian mandiri Perguruan Tinggi Negeri.
+              </p>
+
+              <h2>Apa Saja yang Baru di Versi Ini?</h2>
+              <p>
+                Tim pengembang kami telah melakukan observasi mendalam untuk memastikan platform test ini tidak hanya sekadar menampilkan soal pilihan ganda, tetapi juga menyediakan analisis komprehensif.
+              </p>
+              
+              <ul>
+                <li><strong>Timer Real-time yang Terkalibrasi:</strong> Sistem waktu yang tidak akan tereset meski peserta secara tidak sengaja memuat ulang (refresh) halaman.</li>
+                <li><strong>Sistem Penilaian Passing Grade:</strong> Otomatis menyesuaikan dengan standar formasi atau jurusan yang dipilih (misal: TWK, TIU, TKP).</li>
+                <li><strong>Analitik Kelemahan Materi:</strong> Setelah ujian selesai, peserta langsung menerima grafik materi mana yang paling banyak salah (misal: "Silogisme" atau "Deret Angka").</li>
+                <li><strong>Mode Offline-Sync:</strong> Jawaban disimpan sementara di memori perangkat lokal dan akan terkirim otomatis saat koneksi internet kembali stabil.</li>
+              </ul>
+
+              <blockquote>
+                "Teknologi yang baik adalah teknologi yang tidak menyulitkan penggunanya. Kami ingin peserta didik fokus pada soal ujiannya, bukan pusing memikirkan teknis aplikasinya." — Juan Daniel, Founder EDUSYNC.
+              </blockquote>
+
+              <h2>Membangun Kepercayaan Diri Melalui Latihan</h2>
+              <p>
+                Berdasarkan data dari hasil uji coba beta bulan lalu yang melibatkan lebih dari 5.000 peserta, 82% mengaku merasa jauh lebih siap dan familiar dengan antarmuka CAT. EDUSYNC berkomitmen untuk terus menghadirkan pembelajaran yang murah dan mudah dijangkau oleh semua lini.
+              </p>
+
+              <p>
+                Bagi Anda pengguna institusi, fitur ini sudah otomatis aktif di dashboard admin. Silakan buat sesi ujian pertama Anda dan unggah bank soal melalui template Excel yang telah kami sediakan di menu "Dokumentasi".
+              </p>
+            </article>
+
+            <!-- Tags & Share Section -->
+            <div class="mt-12 flex flex-col sm:flex-row items-center justify-between border-t border-b border-slate-200 py-6 dark:border-slate-700">
+              
+              <!-- Tags -->
+              <div class="flex flex-wrap gap-2 mb-4 sm:mb-0">
+                <span class="text-sm font-semibold text-dark dark:text-white mr-2">Tags:</span>
+                <a href="#" class="rounded bg-slate-100 px-3 py-1 text-xs font-medium text-secondary hover:bg-primary hover:text-white transition dark:bg-slate-800 dark:text-slate-300 dark:hover:bg-primary">#Update</a>
+                <a href="#" class="rounded bg-slate-100 px-3 py-1 text-xs font-medium text-secondary hover:bg-primary hover:text-white transition dark:bg-slate-800 dark:text-slate-300 dark:hover:bg-primary">#SimulasiCAT</a>
+                <a href="#" class="rounded bg-slate-100 px-3 py-1 text-xs font-medium text-secondary hover:bg-primary hover:text-white transition dark:bg-slate-800 dark:text-slate-300 dark:hover:bg-primary">#ASN</a>
+              </div>
+
+              <!-- Share -->
+              <div class="flex items-center gap-3">
+                <span class="text-sm font-semibold text-dark dark:text-white">Bagikan:</span>
+                <a href="#" class="flex h-8 w-8 items-center justify-center rounded-full bg-blue-600 text-white hover:opacity-80 transition" title="Share to Facebook">
+                  <svg class="h-4 w-4 fill-current" viewBox="0 0 24 24"><path d="M22.675 0h-21.35C.597 0 0 .597 0 1.325v21.351C0 23.403.597 24 1.325 24H12.82v-9.294H9.692v-3.622h3.128V8.413c0-3.1 1.893-4.788 4.659-4.788 1.325 0 2.463.099 2.795.143v3.24l-1.918.001c-1.504 0-1.795.715-1.795 1.763v2.313h3.587l-.467 3.622h-3.12V24h6.116C23.403 24 24 23.403 24 22.675V1.325C24 .597 23.403 0 22.675 0z"/></svg>
+                </a>
+                <a href="#" class="flex h-8 w-8 items-center justify-center rounded-full bg-sky-500 text-white hover:opacity-80 transition" title="Share to Twitter">
+                  <svg class="h-4 w-4 fill-current" viewBox="0 0 24 24"><path d="M23.953 4.57a10 10 0 01-2.825.775 4.958 4.958 0 002.163-2.723c-.951.555-2.005.959-3.127 1.184a4.92 4.92 0 00-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 00-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 01-2.228-.616v.06a4.923 4.923 0 003.946 4.827 4.996 4.996 0 01-2.212.085 4.936 4.936 0 004.604 3.417 9.867 9.867 0 01-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 007.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0024 4.59z"/></svg>
+                </a>
+                <a href="#" class="flex h-8 w-8 items-center justify-center rounded-full bg-green-500 text-white hover:opacity-80 transition" title="Share to WhatsApp">
+                  <svg class="h-4 w-4 fill-current" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                </a>
+              </div>
+            </div>
+
+            <!-- Author Box -->
+            <div class="group mt-12 overflow-hidden rounded-[2rem] border border-white/20 bg-white/40 p-1px shadow-2xl shadow-slate-200/40 backdrop-blur-xl transition-all duration-500 hover:-translate-y-1 hover:shadow-3xl dark:border-slate-800/50 dark:bg-slate-900/60 dark:shadow-none">
+  <div class="relative overflow-hidden rounded-[1.95rem] bg-gradient-to-br from-white/80 to-white/40 p-8 dark:from-slate-900/90 dark:to-slate-900/50">
+    
+    <div class="absolute -right-20 -top-20 h-64 w-64 rounded-full bg-primary/5 blur-3xl transition-all duration-700 group-hover:bg-primary/10"></div>
+    
+    <div class="relative flex flex-col gap-8 md:flex-row md:items-center">
+      <div class="relative flex-shrink-0 self-start md:self-center">
+        <div class="absolute -inset-2 rounded-full bg-gradient-to-tr from-primary via-cyan-400 to-emerald-400 opacity-20 blur-lg transition-opacity duration-500 group-hover:opacity-40"></div>
+        <div class="relative h-32 w-32 overflow-hidden rounded-full border-2 border-white bg-slate-100 p-1 shadow-inner dark:border-slate-800 dark:bg-slate-800">
+          <img 
+            src="dist/img/juan2.png" 
+            alt="Juan Daniel" 
+            class="h-full w-full rounded-full object-contain transition-transform duration-700 group-hover:scale-110 max-w-full h-auto" 
+          />
+        </div>
+      </div>
+
+      <div class="flex-1">
+        <div class="flex flex-col gap-4 lg:flex-row lg:items-center lg:justify-between">
+          <div>
+            <h3 class="text-3xl font-extrabold tracking-tight text-slate-900 dark:text-white">
+              Juan Daniel
+            </h3>
+            <p class="mt-1 flex items-center gap-2 text-sm font-semibold uppercase tracking-wider text-primary">
+              <span class="h-1 w-4 rounded-full bg-primary"></span>
+              Founder EDUSYNC &amp; Educator
+            </p>
+          </div>
+          
+          <div class="flex items-center gap-3">
+            <a href="#" class="group/btn flex items-center gap-2 rounded-full bg-slate-900 px-6 py-2.5 text-sm font-bold text-white transition-all duration-300 hover:bg-primary hover:shadow-lg hover:shadow-primary/30 dark:bg-white dark:text-slate-900 dark:hover:bg-primary dark:hover:text-white">
+              <span>Follow</span>
+              <svg class="h-4 w-4 transition-transform duration-300 group-hover/btn:translate-x-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4" />
+              </svg>
+            </a>
+            <a href="index.html#about" class="flex items-center gap-2 rounded-full border border-slate-200 bg-white/50 px-6 py-2.5 text-sm font-bold text-slate-700 transition-all duration-300 hover:border-primary hover:text-primary dark:border-slate-700 dark:bg-slate-800/50 dark:text-slate-200 dark:hover:border-primary">
+              Profil
+            </a>
+          </div>
+        </div>
+
+        <p class="text-md font-medium text-secondary md:text-lg text-justify">
+          Founder <span class="font-semibold text-slate-900 dark:text-slate-200">EDUSYNC</span> dan tenaga pendidik Math-Scientics. Berdedikasi untuk menciptakan platform pembelajaran yang <span class="italic">mudah, murah, dan cerdas</span> guna mendukung pemerataan pendidikan di Indonesia.
+        </p>
+
+        <div class="mt-6 flex flex-wrap gap-2">
+          <span class="inline-flex items-center rounded-full border border-slate-200/60 bg-slate-100 px-3 py-1 text-xs font-semibold text-slate-600 transition hover:bg-primary hover:text-white dark:border-slate-700/50 dark:bg-slate-800 dark:text-slate-300 dark:hover:bg-primary">#EdTech</span>
+          <span class="inline-flex items-center rounded-full border border-slate-200/60 bg-slate-100 px-3 py-1 text-xs font-semibold text-slate-600 transition hover:bg-primary hover:text-white dark:border-slate-700/50 dark:bg-slate-800 dark:text-slate-300 dark:hover:bg-primary">#Pembelajaran</span>
+          <span class="inline-flex items-center rounded-full border border-slate-200/60 bg-slate-100 px-3 py-1 text-xs font-semibold text-slate-600 transition hover:bg-primary hover:text-white dark:border-slate-700/50 dark:bg-slate-800 dark:text-slate-300 dark:hover:bg-primary">#Platform</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+          </div>
+        </div>
+      </div>
+    </main>
+    <!-- Article Wrapper End -->
+
+    <!-- Footer Start -->
+    <footer class="bg-dark pt-24 pb-12">
+      <div class="container">
+        <div class="flex flex-wrap">
+          <div class="mb-12 w-full px-4 font-medium text-slate-300 md:w-1/3">
+            <h2 class="mb-5 text-4xl font-bold text-white">EDUSYNC</h2>
+            <h3 class="mb-2 text-2xl font-bold">Hubungi Kami</h3>
+            <p>admin@edusync.edu</p>
+            <p>Jl. Pendidikan No. 1</p>
+            <p>Indonesia</p>
+          </div>
+          <div class="mb-12 w-full px-4 md:w-1/3">
+            <h3 class="mb-5 text-xl font-semibold text-white">Tautan</h3>
+            <ul class="text-slate-300">
+              <li><a href="#home" class="mb-3 inline-block text-base hover:text-primary">Beranda</a></li>
+              <li><a href="#about" class="mb-3 inline-block text-base hover:text-primary">Mengapa EDUSYNC</a></li>
+              <li><a href="#portfolio" class="mb-3 inline-block text-base hover:text-primary">Platform EDUSYNC</a></li>
+              <li><a href="#contact" class="mb-3 inline-block text-base hover:text-primary">Hubungi Kami</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="w-full border-t border-slate-700 pt-10">
+          <div class="mb-5 flex items-center justify-center">
+            <!-- Youtube -->
+            <a href="#" class="mr-3 flex h-9 w-9 items-center justify-center rounded-full border border-slate-300 text-slate-300 hover:border-primary hover:bg-primary hover:text-white">
+              <svg role="img" width="20" class="fill-current" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+              </svg>
+            </a>
+          </div>
+          <p class="text-center text-xs font-medium text-slate-500">
+            Di buat oleh <a href="#" class="font-bold text-primary">Founder EDUSYNC</a> menggunakan <a href="https://tailwindcss.com" target="_blank" class="font-bold text-pink-500">Tailwind CSS</a>.
+          </p>
+        </div>
+      </div>
+    </footer>
+    <!-- Footer End -->
+
+    <!-- Back to top Start -->
+    <a href="#" class="fixed bottom-4 right-4 z-[9999] hidden h-14 w-14 items-center justify-center rounded-full bg-primary p-4 hover:animate-pulse shadow-lg transition-all" id="to-top">
+      <span class="mt-2 block h-5 w-5 rotate-45 border-t-2 border-l-2 border-white"></span>
+    </a>
+    <!-- Back to top End -->
+    <script src="dist/js/script.js"></script>
+    <!-- Interactive Scripts -->
+    <script>
+      document.addEventListener('DOMContentLoaded', function () {
+        // Hamburger Menu Logic
+        const hamburger = document.querySelector('#hamburger');
+        const navMenu = document.querySelector('#nav-menu');
+
+        if (hamburger && navMenu) {
+          hamburger.addEventListener('click', function () {
+            hamburger.classList.toggle('hamburger-active');
+            navMenu.classList.toggle('hidden');
+          });
+        }
+
+        // Navbar Fixed effect & Back to Top logic
+        const header = document.querySelector('header');
+        const toTop = document.querySelector('#to-top');
+
+        window.onscroll = function () {
+          if (header && toTop) {
+            const fixedNav = header.offsetTop;
+
+            if (window.pageYOffset > fixedNav) {
+              header.classList.add('navbar-fixed');
+              toTop.classList.remove('hidden');
+              toTop.classList.add('flex');
+            } else {
+              header.classList.remove('navbar-fixed');
+              toTop.classList.remove('flex');
+              toTop.classList.add('hidden');
+            }
+          }
+        };
+
+        // Dark Mode Toggle Logic
+        const darkToggle = document.querySelector('#dark-toggle');
+        const html = document.querySelector('html');
+        const toggleCircle = document.querySelector('.toggle-circle');
+
+        if (darkToggle && html && toggleCircle) {
+          // Initialize toggle state
+          if (html.classList.contains('dark')) {
+            darkToggle.checked = true;
+            toggleCircle.classList.add('translate-x-4');
+          } else {
+            darkToggle.checked = false;
+            toggleCircle.classList.remove('translate-x-4');
+          }
+
+          // Toggle event listener
+          darkToggle.addEventListener('change', function () {
+            console.log('Toggle changed:', this.checked); // Debug log
+            if (this.checked) {
+              html.classList.add('dark');
+              localStorage.setItem('theme', 'dark');
+              toggleCircle.classList.add('translate-x-4');
+            } else {
+              html.classList.remove('dark');
+              localStorage.setItem('theme', 'light');
+              toggleCircle.classList.remove('translate-x-4');
+            }
+          });
+        }
+
+        // Dynamic Blog Content Based on URL Parameter
+        const urlParams = new URLSearchParams(window.location.search);
+        const project = urlParams.get('project');
+
+        const articles = {
+          beritasatu: {
+            title: "Perilisan Fitur Baru: Simulasi CAT (Computer Assisted Test) EDUSYNC v2.0",
+            badge: "Update Platform",
+            date: "24 Oktober 2024",
+            readTime: "5 Menit Membaca",
+            author: "Juan Daniel",
+            authorImg: "dist/img/juan2.png",
+            heroImg: "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80",
+            heroAlt: "Simulasi CAT EDUSYNC",
+            heroCaption: "Ilustrasi antarmuka ujian di platform EDUSYNC. Sumber: Unsplash.",
+            content: `
+              <p>
+                Kami dengan bangga mengumumkan perilisan pembaruan terbesar tahun ini untuk platform EDUSYNC. Menjawab tingginya permintaan dari para mitra sekolah dan lembaga pelatihan, fitur simulasi CAT (Computer Assisted Test) kini telah rilis sepenuhnya di versi 2.0. 
+              </p>
+              
+              <p>
+                Simulasi ini dirancang dengan algoritma yang mengadaptasi sistem ujian resmi milik negara. Tujuannya sangat jelas: memberikan pengalaman nyata dan mengurangi rasa gugup peserta didik saat hari ujian tiba, baik itu untuk seleksi CPNS, BUMN, maupun ujian mandiri Perguruan Tinggi Negeri.
+              </p>
+
+              <h2>Apa Saja yang Baru di Versi Ini?</h2>
+              <p>
+                Tim pengembang kami telah melakukan observasi mendalam untuk memastikan platform test ini tidak hanya sekadar menampilkan soal pilihan ganda, tetapi juga menyediakan analisis komprehensif.
+              </p>
+              
+              <ul>
+                <li><strong>Timer Real-time yang Terkalibrasi:</strong> Sistem waktu yang tidak akan tereset meski peserta secara tidak sengaja memuat ulang (refresh) halaman.</li>
+                <li><strong>Sistem Penilaian Passing Grade:</strong> Otomatis menyesuaikan dengan standar formasi atau jurusan yang dipilih (misal: TWK, TIU, TKP).</li>
+                <li><strong>Analitik Kelemahan Materi:</strong> Setelah ujian selesai, peserta langsung menerima grafik materi mana yang paling banyak salah (misal: "Silogisme" atau "Deret Angka").</li>
+                <li><strong>Mode Offline-Sync:</strong> Jawaban disimpan sementara di memori perangkat lokal dan akan terkirim otomatis saat koneksi internet kembali stabil.</li>
+              </ul>
+
+              <blockquote>
+                "Teknologi yang baik adalah teknologi yang tidak menyulitkan penggunanya. Kami ingin peserta didik fokus pada soal ujiannya, bukan pusing memikirkan teknis aplikasinya." — Juan Daniel, Founder EDUSYNC.
+              </blockquote>
+
+              <h2>Membangun Kepercayaan Diri Melalui Latihan</h2>
+              <p>
+                Berdasarkan data dari hasil uji coba beta bulan lalu yang melibatkan lebih dari 5.000 peserta, 82% mengaku merasa jauh lebih siap dan familiar dengan antarmuka CAT. EDUSYNC berkomitmen untuk terus menghadirkan pembelajaran yang murah dan mudah dijangkau oleh semua lini.
+              </p>
+
+              <p>
+                Bagi Anda pengguna institusi, fitur ini sudah otomatis aktif di dashboard admin. Silakan buat sesi ujian pertama Anda dan unggah bank soal melalui template Excel yang telah kami sediakan di menu "Dokumentasi".
+              </p>
+            `,
+            breadcrumb: "Perilisan Fitur Baru: Simulasi CAT"
+          },
+          beritadua: {
+            title: "Tips Efektif Belajar Mandiri untuk UTBK",
+            badge: "Tips Belajar",
+            date: "20 Oktober 2024",
+            readTime: "4 Menit Membaca",
+            author: "Juan Daniel",
+            authorImg: "https://images.unsplash.com/photo-1599566150163-29194dcaad36?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80",
+            heroImg: "https://images.unsplash.com/photo-1434030216411-0b793f4b4173?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80",
+            heroAlt: "Tips Belajar UTBK",
+            heroCaption: "Ilustrasi belajar mandiri. Sumber: Unsplash.",
+            content: `
+              <p>
+                Menghadapi seleksi PTN melalui UTBK membutuhkan strategi yang tepat. Bukan sekadar menghafal rumus atau fakta, tetapi bagaimana kita mengelola waktu dan fokus belajar.
+              </p>
+              
+              <p>
+                Teknik pomodoro, misalnya, sangat efektif untuk menjaga konsentrasi. Belajar 25 menit penuh, istirahat 5 menit, ulangi. Ini membantu otak tetap fresh dan produktif.
+              </p>
+
+              <h2>Teknik Active Recall</h2>
+              <p>
+                Jangan hanya membaca ulang materi. Cobalah jelaskan kembali dengan kata-kata sendiri, atau ajukan pertanyaan pada diri sendiri. Ini memperkuat memori jangka panjang.
+              </p>
+              
+              <ul>
+                <li><strong>Spaced Repetition:</strong> Ulangi materi pada interval waktu yang meningkat (hari 1, 3, 7, 14).</li>
+                <li><strong>Interleaved Practice:</strong> Campur berbagai topik dalam satu sesi belajar.</li>
+                <li><strong>Self-Testing:</strong> Gunakan soal latihan untuk mengukur pemahaman.</li>
+              </ul>
+
+              <blockquote>
+                "Belajar itu seperti olahraga. Konsistensi dan teknik yang benar akan membawa hasil maksimal." — Juan Daniel.
+              </blockquote>
+
+              <h2>Motivasi dan Keseimbangan</h2>
+              <p>
+                Jangan lupa istirahat cukup, makan sehat, dan jaga kesehatan mental. UTBK bukan akhir dari segalanya; ini hanya salah satu langkah menuju masa depan.
+              </p>
+            `,
+            breadcrumb: "Tips Efektif Belajar Mandiri untuk UTBK"
+          },
+          beritatiga: {
+            title: "Pentingnya Literasi Digital di Sekolah",
+            badge: "Edukasi Modern",
+            date: "15 Oktober 2024",
+            readTime: "6 Menit Membaca",
+            author: "Juan Daniel",
+            authorImg: "https://images.unsplash.com/photo-1599566150163-29194dcaad36?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80",
+            heroImg: "https://images.unsplash.com/photo-1573164713988-8665fc963095?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80",
+            heroAlt: "Literasi Digital",
+            heroCaption: "Ilustrasi literasi digital di sekolah. Sumber: Unsplash.",
+            content: `
+              <p>
+                Di era digital ini, siswa sering kali mahir menggunakan media sosial namun kurang dalam memvalidasi informasi. Literasi digital menjadi kunci untuk pendidikan modern.
+              </p>
+              
+              <p>
+                EDUSYNC hadir untuk membantu sekolah mengintegrasikan literasi digital ke dalam kurikulum. Mulai dari verifikasi sumber, etika online, hingga keterampilan coding dasar.
+              </p>
+
+              <h2>Mengapa Literasi Digital Penting?</h2>
+              <p>
+                Informasi palsu menyebar cepat di internet. Siswa perlu belajar membedakan fakta dari opini, serta memahami dampak kata-kata di dunia maya.
+              </p>
+              
+              <ul>
+                <li><strong>Verifikasi Informasi:</strong> Cek sumber, tanggal, dan kredibilitas penulis.</li>
+                <li><strong>Etika Online:</strong> Hormati privasi orang lain, hindari cyberbullying.</li>
+                <li><strong>Keterampilan Dasar:</strong> Penggunaan tools seperti Google Classroom, Zoom, dan platform e-learning.</li>
+              </ul>
+
+              <blockquote>
+                "Pendidikan bukan hanya transfer pengetahuan, tapi juga membentuk karakter digital yang bertanggung jawab." — Juan Daniel.
+              </blockquote>
+
+              <h2>Implementasi di Sekolah</h2>
+              <p>
+                Mulai dari kelas kecil dengan diskusi online, hingga proyek kolaboratif menggunakan tools digital. EDUSYNC menyediakan modul siap pakai untuk guru.
+              </p>
+            `,
+            breadcrumb: "Pentingnya Literasi Digital di Sekolah"
+          }
+        };
+
+        if (project && articles[project]) {
+          const article = articles[project];
+
+          // Update title
+          document.title = article.title + " - EDUSYNC";
+
+          // Update breadcrumb
+          const breadcrumbLink = document.querySelector('.breadcrumb-link');
+          if (breadcrumbLink) breadcrumbLink.textContent = article.breadcrumb;
+
+          // Update badge
+          const badge = document.querySelector('.article-badge');
+          if (badge) badge.textContent = article.badge;
+
+          // Update title
+          const title = document.querySelector('.article-title');
+          if (title) title.textContent = article.title;
+
+          // Update author info
+          const authorImg = document.querySelector('.author-img');
+          if (authorImg) authorImg.src = article.authorImg;
+
+          const authorName = document.querySelector('.author-name');
+          if (authorName) authorName.textContent = article.author;
+
+          const articleDate = document.querySelector('.article-date');
+          if (articleDate) articleDate.textContent = article.date;
+
+          const readTime = document.querySelector('.read-time');
+          if (readTime) readTime.textContent = article.readTime;
+
+          // Update hero image
+          const heroImg = document.querySelector('.hero-img');
+          if (heroImg) {
+            heroImg.src = article.heroImg;
+            heroImg.alt = article.heroAlt;
+          }
+
+          const heroCaption = document.querySelector('.hero-caption');
+          if (heroCaption) heroCaption.textContent = article.heroCaption;
+
+          // Update content
+          const content = document.querySelector('.article-content');
+          if (content) content.innerHTML = article.content;
+        }
+      });
+    </script>
+  </body>
+</html>
